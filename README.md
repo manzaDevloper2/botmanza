@@ -4,10 +4,10 @@
   <p>A feature-rich WhatsApp bot built with Node.js and <a href="https://github.com/WhiskeySockets/Baileys">Baileys</a>.<br/>
   Comes with an interactive CLI, web dashboard, and a full suite of commands out of the box.</p>
 
-<a href="https://github.com/manzaDevloper2/botmanza/stargazers"><img src="https://img.shields.io/github/stars/manzadev/manza?style=flat-square&color=yellow" alt="Stars" /></a>
-<a href="https://github.com/manzaDevloper2/botmanza/network/members"><img src="https://img.shields.io/github/forks/manzadev/manza?style=flat-square&color=blue" alt="Forks" /></a>
-<a href="https://github.com/manzaDevloper2/botmanza/issues"><img src="https://img.shields.io/github/issues/manzadev/manza?style=flat-square&color=green" alt="Issues" /></a>
-<a href="https://github.com/manzaDevloper2/botmanza/pulls"><img src="https://img.shields.io/github/issues-pr/manzadev/manza?style=flat-square&color=orange" alt="Pull Requests" /></a>
+<a href="https://github.com/manzaDevloper2/botmanza/stargazers"><img src="https://img.shields.io/github/stars/manzaDevloper2/botmanza?style=flat-square&color=yellow" alt="Stars" /></a>
+<a href="https://github.com/manzaDevloper2/botmanza/network/members"><img src="https://img.shields.io/github/forks/manzaDevloper2/botmanza?style=flat-square&color=blue" alt="Forks" /></a>
+<a href="https://github.com/manzaDevloper2/botmanza/issues"><img src="https://img.shields.io/github/issues/manzaDevloper2/botmanza?style=flat-square&color=green" alt="Issues" /></a>
+<a href="https://github.com/manzaDevloper2/botmanza/pulls"><img src="https://img.shields.io/github/issues-pr/manzaDevloper2/botmanza?style=flat-square&color=orange" alt="Pull Requests" /></a>
 </div>
 
 <br />
@@ -481,8 +481,8 @@ global.database = {
 	// Saves all data inside a local folder named 'manzasesi'
 	path: "manzasesi",
 	options: {
-		store: true, // -> Saves to manzadev/bot_store.json
-		database: true, // -> Saves to manzadev/bot_database.json
+		store: true, // -> Saves to manzasesi/bot_store.json
+		database: true, // -> Saves to manzasesi/bot_database.json
 	},
 };
 ```
