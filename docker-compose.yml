@@ -1,0 +1,7 @@
+services:
+    bot:
+        build: .
+        volumes:
+            - ./database:/app/database
+            - ./manzasesi:/app/manzadev
+        restart: on-failure

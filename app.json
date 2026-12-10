@@ -1,0 +1,16 @@
+{
+	"name": "manza",
+	"description": "WhatsApp Bot Using Lib Baileys",
+	"repository": "https://github.com/manzaDevloper2/botmanza",
+	"keywords": ["whatsapp-bot", "multi-device", "bot", "whatsapp"],
+	"formation": {
+		"worker": {
+			"quantity": 1
+		}
+	},
+	"buildpacks": [
+		{
+			"url": "heroku/nodejs"
+		}
+	]
+}
